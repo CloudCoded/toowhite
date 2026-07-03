@@ -29,7 +29,7 @@ export const AnimatedFAQ: React.FC<AnimatedFAQProps> = ({ faqs, className = '' }
             onClick={() => toggleFAQ(index)}
             className="w-full px-[29px] py-[25px] flex items-center justify-between text-left hover:bg-[#f8fee5] transition-colors duration-200"
           >
-            <span className="[font-family:'Inter',Helvetica] font-normal text-[#2d3b36] text-lg md:text-xl pr-4">
+            <span className="font-serif font-normal text-[#2d3b36] text-lg md:text-xl pr-4">
               {faq.question}
             </span>
             <ChevronDown 
@@ -45,7 +45,7 @@ export const AnimatedFAQ: React.FC<AnimatedFAQProps> = ({ faqs, className = '' }
             }`}
           >
             <div className="px-[29px] pb-[25px]">
-              <p className="[font-family:'Inter',Helvetica] font-normal text-[#525349] text-sm md:text-base tracking-[-0.70px] leading-relaxed">
+              <p className="font-serif font-normal italic text-[#525349] text-sm md:text-base tracking-[-0.70px] leading-relaxed">
                 {faq.answer}
               </p>
             </div>

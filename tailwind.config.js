@@ -56,6 +56,7 @@ module.exports = {
           '"Segoe UI Symbol"',
           '"Noto Color Emoji"',
         ],
+        serif: ['"DM Serif Display"', "serif"],
       },
       keyframes: {
         "accordion-down": {

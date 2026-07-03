@@ -6,11 +6,11 @@
 ![Vite](https://img.shields.io/badge/Bundler-Vite-646CFF?style=flat-square&logo=vite&logoColor=yellow)
 ![Status](https://img.shields.io/badge/Status-Deployed-success?style=flat-square)
 
-> A modern, responsive **front-end skincare website** built with **React + TypeScript + Tailwind CSS**, designed to showcase skincare products with animations, interactive components, and a clean marketing-style UI.
+> A modern, responsive **front-end too-white website** built with **React + TypeScript + Tailwind CSS**, designed to showcase too-white products with animations, interactive components, and a clean marketing-style UI.
 
 
 ## 📖 Overview
-This project is a **product-focused landing page** for a skincare brand. It highlights products, benefits, and FAQs with animations and reusable components, offering a **smooth and engaging user experience**.
+This project is a **product-focused landing page** for a too-white brand. It highlights products, benefits, and FAQs with animations and reusable components, offering a **smooth and engaging user experience**.
 
 
 
@@ -40,8 +40,6 @@ This project is a **product-focused landing page** for a skincare brand. It high
 
 ```bash
 # Clone repository
-git clone https://github.com/becodewala-youtube/SkinCare
-cd skincare-website
 
 # Install dependencies
 npm install
