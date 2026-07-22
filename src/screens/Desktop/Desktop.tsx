@@ -1,8 +1,8 @@
 import {
-  HeartIcon,
-  ShoppingBagIcon,
-  UserIcon,
-  Menu,
+  // HeartIcon,
+  // ShoppingBagIcon,
+  // UserIcon,
+  // Menu,
   X,
   Headphones,
   Award,
@@ -11,20 +11,21 @@ import { useState, useEffect } from "react";
 import { Badge } from "../../components/ui/badge";
 import { Button } from "../../components/ui/button";
 import { LoadingScreen } from "../../components/animations/LoadingScreen";
-import { TextReveal } from "../../components/animations/TextReveal";
-import { ProductCarousel } from "../../components/animations/ProductCarousel";
-import { ProductFilter } from "../../components/animations/ProductFilter";
+// import { TextReveal } from "../../components/animations/TextReveal";
+// import { ProductCarousel } from "../../components/animations/ProductCarousel";
+// import { ProductFilter } from "../../components/animations/ProductFilter";
 import { AnimatedFAQ } from "../../components/animations/AnimatedFAQ";
 
-import p1 from "../../assets/p1.svg";
+// import p1 from "../../assets/p1.svg";
 import logot from "../../assets/logot.png";
-import p2 from "../../assets/p2.svg";
-import p3 from "../../assets/p3.png";
-import p4 from "../../assets/p4.png";
-import p5 from "../../assets/p5.png";
-import p6 from "../../assets/p6.png";
-import model from "../../assets/model.png";
+// import p2 from "../../assets/p2.svg";
+// import p3 from "../../assets/p3.png";
+// import p4 from "../../assets/p4.png";
+// import p5 from "../../assets/p5.png";
+// import p6 from "../../assets/p6.png";
+// import model from "../../assets/model.png";
 import model1 from "../../assets/model1.png";
+import rep from "../../assets/rep.png"
 import model2 from "../../assets/model2.png";
 import logo1 from "../../assets/logo1.png";
 
@@ -124,16 +125,16 @@ export const Desktop = (): JSX.Element => {
   ];
 
   // Footer links
-  const socialLinks = [
-    {
-      name: "Facebook",
-      url: "https://www.facebook.com/bafascosmetics",
-    },
-    {
-      name: "Instagram",
-      url: "https://www.instagram.com/bafascosmetics/",
-    },
-  ];
+  // const socialLinks = [
+  //   {
+  //     name: "Facebook",
+  //     url: "https://www.facebook.com/bafascosmetics",
+  //   },
+  //   {
+  //     name: "Instagram",
+  //     url: "https://www.instagram.com/bafascosmetics/",
+  //   },
+  // ];
   // const policyLinks = ["Terms of Service", "Privacy Policy", "Cookies Policy"];
 
   const handleLoadingComplete = () => {
@@ -331,7 +332,7 @@ export const Desktop = (): JSX.Element => {
           <img
             className="absolute w-[300px] md:w-[450px] lg:w-[610px] h-[350px] md:h-[500px] lg:h-[676px] top-0 left-1/2 md:left-[400px] lg:left-[673px] transform -translate-x-1/2 md:transform-none object-cover rounded-2xl"
             alt="Skincare product"
-            src={model1}
+            src={rep}
           />
 
           <div className="absolute w-[280px] md:w-[400px] lg:w-[476px] h-[80px] md:h-[90px] lg:h-[100px] top-[320px] md:top-[450px] lg:top-[546px] left-1/2 md:left-[450px] lg:left-[740px] transform -translate-x-1/2 md:transform-none bg-[#eff5e1] rounded-[200px] flex items-center px-2">
@@ -557,16 +558,16 @@ export const Desktop = (): JSX.Element => {
                 Join The TooWhite Community Now.
               </h2>
             </div>
-            <div className="text-center md:text-right">
+            {/* <div className="text-center md:text-right">
               <h3 className="font-serif font-normal text-md md:text-xl lg:text-2xl tracking-[-0.60px] leading-[normal] mb-2">
                 Get in Touch
               </h3>
               <p className="font-serif font-normal italic text-2xl md:text-4xl lg:text-5xl tracking-[-1.20px] leading-[normal] hover:text-[#eff5e1]/80 transition-colors cursor-pointer">
-                {/* contact.toowhite.com
-                <br /> */}
+                contact.toowhite.com
+                <br />
                 +2348032015715
               </p>
-            </div>
+            </div> */}
           </div>
 
           <div className="flex flex-col md:flex-row justify-between space-y-8 md:space-y-0">
