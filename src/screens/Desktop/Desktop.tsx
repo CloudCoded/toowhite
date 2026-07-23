@@ -24,7 +24,7 @@ import logot from "../../assets/logot.png";
 // import p5 from "../../assets/p5.png";
 // import p6 from "../../assets/p6.png";
 // import model from "../../assets/model.png";
-import model1 from "../../assets/model1.png";
+// import model1 from "../../assets/model1.png";
 import rep from "../../assets/rep.png"
 import model2 from "../../assets/model2.png";
 import logo1 from "../../assets/logo1.png";
